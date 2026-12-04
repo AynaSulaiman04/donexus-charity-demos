@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dundas Telopea Anglican Church · Online donations (sample)</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--g:#1C5241;--g2:#2E7D5B;--mint:#EAF5EE;--ink:#14262B;--mut:#5B6B66;--line:#DCE7E0;--gold:#E3B34C;--bg:#FAF8F3}
+*{box-sizing:border-box}body{margin:0;font-family:Montserrat,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+a{color:var(--g)}
+.ribbon{background:var(--ink);color:#F4EFE3;font-size:13px;text-align:center;padding:8px 12px}
+.ribbon b{color:var(--gold)}
+.offer{background:var(--gold);color:var(--ink);text-align:center;font-weight:700;padding:10px 12px;font-size:15px}
+header{max-width:1100px;margin:0 auto;padding:22px 20px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:20px;color:var(--g)}
+.logo small{display:block;font-weight:500;font-size:12px;color:var(--mut)}
+nav a{margin-left:18px;font-size:14px;font-weight:600;text-decoration:none}
+.hero{max-width:1100px;margin:0 auto;padding:30px 20px 50px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+.eyebrow{color:var(--g2);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font-size:44px;line-height:1.1;margin:10px 0 16px;letter-spacing:-1px}
+.lead{font-size:18px;color:var(--mut);max-width:520px}
+.ticks{list-style:none;padding:0;margin:24px 0 0}
+.ticks li{padding:6px 0 6px 30px;position:relative;font-weight:500}
+.ticks li:before{content:"";position:absolute;left:0;top:10px;width:18px;height:18px;border-radius:50%;background:var(--mint);border:2px solid var(--g2)}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 12px 30px rgba(20,38,43,.07)}
+.card h2{margin:0 0 4px;font-size:20px}
+.card .sub{color:var(--mut);font-size:13px;margin-bottom:16px}
+.fund{border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:8px;cursor:pointer}
+.fund b{display:block;font-size:14px}.fund span{font-size:12px;color:var(--mut)}
+.fund.on{border-color:var(--g);background:var(--mint)}
+.amts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}
+.amt{border:1.5px solid var(--line);border-radius:10px;padding:10px 0;text-align:center;font-weight:700;cursor:pointer}
+.amt.on{background:var(--g);color:#fff;border-color:var(--g)}
+.freq{display:flex;background:var(--mint);border-radius:10px;padding:4px;margin-bottom:14px}
+.freq div{flex:1;text-align:center;padding:8px;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer}
+.freq .on{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.btn{display:block;width:100%;background:var(--g);color:#fff;border:0;border-radius:12px;padding:14px;font:700 16px Montserrat,Arial;cursor:pointer;text-align:center;text-decoration:none}
+.note{font-size:12px;color:var(--mut);text-align:center;margin-top:10px}
+section.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.wrap{max-width:1100px;margin:0 auto;padding:50px 20px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.f h3{margin:8px 0 6px;font-size:17px}.f p{margin:0;color:var(--mut);font-size:14px}
+.num{width:36px;height:36px;border-radius:50%;background:var(--g);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+h2.t{font-size:28px;margin:0 0 24px}
+.cta{background:var(--g);color:#F4EFE3;border-radius:20px;padding:36px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.cta h2{margin:0 0 6px;font-size:26px}.cta p{margin:0;color:#CFE3D8}
+.cta a{background:var(--gold);color:var(--ink);padding:14px 22px;border-radius:12px;font-weight:700;text-decoration:none;white-space:nowrap}
+.cta a.ghost{background:transparent;color:#fff;border:1.5px solid #CFE3D8;margin-left:8px}
+footer{max-width:1100px;margin:0 auto;padding:26px 20px 40px;font-size:12px;color:var(--mut)}
+@media(max-width:860px){.hero,.grid3{grid-template-columns:1fr}h1{font-size:34px}nav{display:none}}
+</style>
+</head>
+<body>
+<div class="ribbon">Sample page prepared by <b>Donexus</b> for Dundas Telopea Anglican Church. Not a live donation page.</div>
+<div class="offer">Limited time: 50% off your first 6 months · for organisations that start before 31 December</div>
+<header>
+  <div class="logo">Dundas Telopea Anglican Church<small>Dundas, NSW</small></div>
+  <nav><a href="#give">Give</a><a href="#how">How it works</a><a href="https://calendly.com/ayna-donexus">Book a demo</a></nav>
+</header>
+
+<div class="hero" id="give">
+  <div>
+    <div class="eyebrow">Online donations</div>
+    <h1>Give online to Dundas Telopea Anglican Church</h1>
+    <p class="lead">A simple, secure donation page in your own name. Donors choose where their gift goes, give once or monthly, and get a receipt straight away.</p>
+    <ul class="ticks">
+      <li>Separate funds, each with its own live total</li>
+      <li>One-off and monthly giving by card</li>
+      <li>Automatic emailed receipts for every donation</li>
+      <li>Money goes straight to your own account</li>
+      <li>Set up for you, with training and support</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>Make a donation</h2>
+    <div class="sub">Choose a fund</div>
+    <div class="fund on"><b>Tithes &amp; offerings</b><span>Weekly giving for the life of the church</span></div><div class="fund"><b>Building fund</b><span>Help maintain and grow our church home</span></div><div class="fund"><b>Missions</b><span>Support outreach here and overseas</span></div><div class="fund"><b>Christmas appeal</b><span>Bless families in our community this Christmas</span></div>
+    <div class="freq"><div class="on">One-off</div><div>Monthly</div></div>
+    <div class="amts"><div class="amt">$20</div><div class="amt on">$50</div><div class="amt">$100</div><div class="amt">Other</div></div>
+    <a class="btn" href="#how">Donate $50 to Tithes &amp; offerings</a>
+    <div class="note">Sample only · no payment is taken on this page</div>
+  </div>
+</div>
+
+<section class="band" id="how"><div class="wrap">
+  <h2 class="t">How it works</h2>
+  <div class="grid3">
+    <div class="f"><div class="num">1</div><h3>We set it up</h3><p>Your name, your logo, your funds. We build the page and connect it to your own account.</p></div>
+    <div class="f"><div class="num">2</div><h3>Share one link</h3><p>Add it to your website, newsletter, social media or a QR code on the wall.</p></div>
+    <div class="f"><div class="num">3</div><h3>Donations come in</h3><p>Donors get an instant receipt. Your team sees every donation and fund total in one dashboard.</p></div>
+  </div>
+</div></section>
+
+<div class="wrap">
+  <div class="cta">
+    <div><h2>Like what you see?</h2><p>We can make this page live for Dundas Telopea Anglican Church. 50% off your first 6 months if you start before 31 December.</p></div>
+    <div><a href="https://calendly.com/ayna-donexus">Book a 15-minute call</a><a class="ghost" href="https://drive.google.com/file/d/1PICqwEulOupziyXW3Sxv_BIqocrqOfrd/view">How it works (PDF)</a></div>
+  </div>
+</div>
+
+<footer>Prepared by Donexus Pty Ltd · ABN 17 699 984 168 · <a href="mailto:ayna@donexus.com.au">ayna@donexus.com.au</a>. Sample figures and funds are for illustration only. If you'd rather we took this page down, just reply to our email.</footer>
+<script>
+document.querySelectorAll('.fund').forEach(f=>f.onclick=()=>{document.querySelectorAll('.fund').forEach(x=>x.classList.remove('on'));f.classList.add('on');upd()});
+document.querySelectorAll('.amt').forEach(a=>a.onclick=()=>{document.querySelectorAll('.amt').forEach(x=>x.classList.remove('on'));a.classList.add('on');upd()});
+document.querySelectorAll('.freq div').forEach(a=>a.onclick=()=>{document.querySelectorAll('.freq div').forEach(x=>x.classList.remove('on'));a.classList.add('on');upd()});
+function upd(){var f=document.querySelector('.fund.on b').textContent,a=document.querySelector('.amt.on').textContent,m=document.querySelector('.freq .on').textContent=='Monthly';document.querySelector('.btn').textContent='Donate '+(a=='Other'?'':a+' ')+(m?'monthly ':'')+'to '+f;}
+</script>
+</body>
+</html>
